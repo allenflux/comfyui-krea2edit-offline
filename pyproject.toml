@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-krea2edit-offline"
+description = "Offline-ready, memory-guarded repackaging of comfyui-krea2edit with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.2.6"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-krea2edit-offline"
+Upstream = "https://github.com/lbouaraba/comfyui-krea2edit.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "comfyui-krea2edit (Offline)"
+Icon = ""
